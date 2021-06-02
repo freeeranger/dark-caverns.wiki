@@ -1,1 +1,1 @@
-Welcome to the dark-caverns wiki!
+Welcome to the Dark Caverns wiki!
