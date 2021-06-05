@@ -8,6 +8,8 @@ Size: Very Small
 The scorchling is one of the many dangerous creatures that roam the molten depths. At first glance it might seem harmless, but don't be mistaken - this creature packs quite the punch! The six-legged monster moves at very high velocities, and when it runs into you the knockback can be lethal. If you manage to kill a scorchling you'll be rewarded with it's tail, and legend has it that this very tail can be used to craft powerful items...
 
 
+
+
 ### Scorchhound
 Biome: Molten Depths
 Type: Hostile
