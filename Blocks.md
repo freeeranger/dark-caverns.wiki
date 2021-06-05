@@ -1,1 +1,1 @@
-WIP
+This is a list of all the blocks that come with the dark caverns.
