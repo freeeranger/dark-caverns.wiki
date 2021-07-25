@@ -22,3 +22,8 @@ A piece of bedrock with cracks all over it. Can be found on the bedrock layer in
 
 ### Gateway to the caverns & gateway to the overworld
 These are basically the teleporters to get between the dimensions. If you jump onto the gateway to the caverns you'll get teleported to the dark caverns and if you jump into the gateway to the overworld you'll get teleported to the overworld (you'll land on the gateway to the caverns, and you'll receive a teleportation cooldown so that you don't instantly teleport back before you have the chance to move out of the way)
+
+<br>
+
+### Glimmershroom block
+A bouncy block, just like slime blocks, but without the sticking ability. It generates in glimmershroom forests as the cap of huge glimmershrooms and also shroomie houses.
