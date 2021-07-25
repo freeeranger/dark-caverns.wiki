@@ -66,6 +66,7 @@ Mining speed: 10
 Durability: 1843  
 Enchantability: 20
 
+<br>
 
 ## Scorchsteel
 Scorchsteel is an upgrade to platinum that'll only work on armor. It's ability is however really powerful. When you've been standing still for over a second you'll get invisibility, and no mobs (not even endermen) will target you until you start moving again and the effect wears off. To get scorchsteeel, first obtain 4 scorchling tails by killing scorchlings (rare drop). Then combine them with 4 iron ingots in a crafting table and you'll get a scorchsteel ingot, which can be used in a smithing table to upgrade the armor. Here are the stats of scorchsteel armor (identical to platinum):
