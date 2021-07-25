@@ -3,7 +3,7 @@ Platinum acts as a base for all of the gear that can be made. It can be obtained
 
 **Armor**  
 Protection values (helmet, chestplate, leggings, boots): 3, 6, 8, 3  
-Armor durability (helmet, chestplate, leggings, boots): 396, 576, 540, 468 
+Armor durability (helmet, chestplate, leggings, boots): 396, 576, 540, 468  
 Armor toughness: 2.5  
 Knockback resistance: 0  
 Enchantability: 20  
@@ -11,7 +11,7 @@ Enchantability: 20
 **Tools**  
 Sword damage: 7.5  
 Axe damage: 9.5 
-Pickaxe damage: 5.5  
+Pickaxe damage: 5.5    
 Shovel damage: 6  
 Hoe damage: 0.5  
 Mining level: 4  
