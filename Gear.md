@@ -46,7 +46,7 @@ Enchantability: 20
 <br>
 
 ## Shroomstone
-Shroomstone is another upgrade to platinum gear. Like hellstone, it comes with some special abilities. If you wear the full armor set, you'll receive jump boost 4 and you won't take any fall damage. Tools will also launch enemies into the air, much like the iron golem does (and also the luminite golem). To get hellstone, find hellstone ore on the molten depths surface (explained in the biome page) and mine it to get hellstone rock. With 4 of these and 4 diamonds you'll be able to make hellstone, which can be used to upgrade platinum gear inside of a smithing table. Here are the stats of hellstone gear:
+Shroomstone is another upgrade to platinum gear. Like hellstone, it comes with some special abilities. If you wear the full armor set, you'll receive jump boost 4 and you won't take any fall damage. Tools will also launch enemies into the air, much like the iron golem does (and also the luminite golem). To get shroomstone, get 4 shroomstone pieces by trading with shroomies. With 4 of these and 4 emeralds you'll be able to make shroomstone, which can be used to upgrade platinum gear inside of a smithing table. Here are the stats of shroomstone gear:
 
 **Armor**  
 Protection values (helmet, chestplate, leggings, boots): 3, 8, 6, 3  
