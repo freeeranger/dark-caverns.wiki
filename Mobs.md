@@ -6,7 +6,7 @@ Here is an overview of all the entities that can be found within the dark cavern
 **Size:** Large  
 **Special properties:** None  
 
-todo
+Luminite golems are stronger versions of iron golems, forged from the luminite found inside of the biome. They aren't easy to kill, and until you're really kitted out you should probably just stay out of their way. When killed, they can drop luminite dust, luminite ore and carfstone.
 
 <br>
 
@@ -16,7 +16,7 @@ todo
 **Size:** Small  
 **Special properties:** None  
 
-todo
+Luminite foxes are quite similar to regular foxes, except they don't like stealing and carrying stuff around and they are quite a bit stronger as well. When killed they'll drop similar items to luminite golems but not as much due to them being quite a bit smaller.
 
 <br>
 
