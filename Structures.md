@@ -6,5 +6,5 @@ The territory marker is a small decorative structure which shows some illager he
 
 The sacret torch is a quite large torch structure which consists of some molten carfstone blocks and fire. It's there to show signify power. And it was built by a mysterious species that hasn't been seen in a long time. It generates in the molten depths.
 
-The shroomie house is a large mushroom structure that's home to the shroomies. It contains some useful workstations, 2 chests with some loot in them and of course a shroomie. Its madeo ut of the same materials as a regular huge glimmershroom: mushroom stem and glimmershroom block.
+The shroomie house is a large mushroom structure that's home to the shroomies. It contains some useful workstations, 2 chests with some loot in them and of course a shroomie. Its madeo ut of the same materials as a regular huge glimmershroom: mushroom stem and glimmershroom block. They generate in the glimmershroom forest.
 
