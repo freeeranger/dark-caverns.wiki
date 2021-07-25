@@ -4,6 +4,8 @@ Dark Caverns is a minecraft mod that aims to expand on mining, adventure and the
 
 If you're new to this mod, I'd recommend checking out [getting to the dark caverns](Getting-to-the-dark-caverns). Also read the tips below, they'll definitely come in handy.
 
+Note: You do of course not have to read through the entire wiki as a lot of stuff is either self explanatory or explained through the advancements. It might also be fun to figure some stuff out on your own!
+
 <br>
 
 ### Tips
