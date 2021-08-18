@@ -5,6 +5,11 @@ A corrupted pearl is a special type of ender pearl that can be obtained by tradi
 
 <br>
 
+### Shroombomb
+A shroombomb is a throwable explosive crafted with 4 gunpowder and 1 glimmershroom (gives 4 shroombombs). This will be extremely useful for both mining and combat!
+
+<br>
+
 ### Luminite stuff
 Luminite can be used to make luminite lanterns, luminite torches, luminite blocks and even throwable luminite torches. They all emit a light level of 15, and throwable luminite torches can (of course) be thrown. This will be really useful to be able to check out a location without going there ore for lighting up huge areas. When you're in the caverns it'll be a much safer alternative to just placing down torches.
 
